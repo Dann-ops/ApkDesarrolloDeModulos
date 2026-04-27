@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">APK(Desarrollo de modulos)</string>
+    <string name="registro_inventario">Registro Inventario</string>
+    <string name="guardar_producto">GUARDAR PRODUCTO</string>
+    <string name="categoria">Categoría</string>
+    <string name="c_digo_de_barras">Código de barras</string>
+</resources>
